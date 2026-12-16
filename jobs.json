@@ -1,0 +1,2927 @@
+{
+  "updated": "2026-12-16",
+  "from": "2026-11-17",
+  "jobs": [
+    {
+      "id": 1206537,
+      "title": "AI自动化测试工程师（存算与AI） - 芯片研发",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7719059352192256309/detail",
+      "status": "open",
+      "cities": [
+        "杭州",
+        "北京",
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        },
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "硬件测试",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "微电子科学与工程",
+        "人工智能",
+        "自动化",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "2027届获得硕士及以上学位，微电子、电子工程、计算机科学与技术、自动化、人工智能等相关专业优先",
+      "major_requirement": "2027届获得硕士及以上学位，微电子、电子工程、计算机科学与技术、自动化、人工智能等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C语言与Python",
+        "GCC、KEIL、IAR等开发环境",
+        "裸机驱动开发能力",
+        "示波器、逻辑分析仪、电源分析仪等仪器原理与使用",
+        "识读原理图",
+        "I2S、UART、Ethernet、I2C、SPI、DDR等常用接口的开发与调试",
+        "基于Audio CODEC等典型外设实现实际功能",
+        "计算机系统与体系结构（DMA、FIFO、Cache、总线）",
+        "存算阵列或NPU的数据流与访存特性",
+        "AI工程实践",
+        "PyTorch/TensorFlow模型的导出与量化流程（ONNX/TFLite）",
+        "算子实现与精度评估方法"
+      ],
+      "posted_at": "2026-12-13T23:33:33.411000",
+      "first_seen_at": "2026-12-14T19:15:38.790196",
+      "last_seen_at": "2026-12-15T19:12:29.820189"
+    },
+    {
+      "id": 1205702,
+      "title": "校招-自动化测试开发工程师（座舱/AI/工具方向）(J18311)",
+      "company": "零跑汽车",
+      "brand": "零跑汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=9920e396-a6c1-4bd9-803c-eb05cefff20d",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "电子信息工程",
+        "自动化",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": "校招-自动化测试开发工程师（座舱/AI/工具方向）(J18311)",
+      "major_requirement": "计算机科学与技术、软件工程、电子信息工程、自动化等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python/C/C++至少一种编程语言",
+        "Shell脚本"
+      ],
+      "posted_at": "2026-12-10T05:58:49",
+      "first_seen_at": "2026-12-11T23:45:57.729870",
+      "last_seen_at": "2026-12-15T21:44:20.047663"
+    },
+    {
+      "id": 1206287,
+      "title": "助理测试工程师（服务器OS业务方向）",
+      "company": "麒麟软件有限公司",
+      "brand": "麒麟软件",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230818030790116482",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "计算机相关专业，2027届毕业生均可投递；",
+      "major_requirement": "计算机相关专业，2027届毕业生均可投递；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 14000,
+      "salary_max": 18000,
+      "skills": [
+        "计算机理论基础（计算机组成原理、操作系统、计算机网络、数据库等）",
+        "软件工程",
+        "软件测试理论基础",
+        "算法基础",
+        "数据结构和相关算法",
+        "Python/Java/Golang/Shell等至少一种编程语言",
+        "U系和R系Linux操作系统及常用命令",
+        "Linux测试工具（如LTP、Unixbench、Iozone、Netperf、speccpu等）",
+        "测试工具源码分析",
+        "操作系统",
+        "虚拟化",
+        "云原生"
+      ],
+      "posted_at": "2026-12-09T16:00:00",
+      "first_seen_at": "2026-12-14T19:05:51.039200",
+      "last_seen_at": "2026-12-15T19:08:20.695448"
+    },
+    {
+      "id": 1199317,
+      "title": "电芯仿真软件工具开发技术员（测试/推广方向）",
+      "company": "宁德时代新能源科技股份有限公司",
+      "brand": "宁德时代新能源科技",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/catlhr/98098#/job/4107f3e4-522a-424b-a534-6d01221b7da6",
+      "status": "open",
+      "cities": [
+        "宁德"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "宁德"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "功能测试",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": "应届生可投递",
+      "major_requirement": "本科及以上学历,拥有电化学/热/力仿真、电芯开发类等相关经验优先,应届生可投递",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-09T11:26:30",
+      "first_seen_at": "2026-12-09T19:29:31.166301",
+      "last_seen_at": "2026-12-15T19:21:42.929142"
+    },
+    {
+      "id": 1199015,
+      "title": "辅助驾驶自动化测试工程师(27届校招)_BCSC",
+      "company": "博世集团",
+      "brand": "博世",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/29CidR1tdvop43qyFD2HwlQC.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/73873#/job/77376c8b-ee1c-4329-8fb4-b9ffd5c8c482",
+      "status": "open",
+      "cities": [
+        "无锡"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "无锡"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "自动化测试",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "车辆工程",
+        "电子信息类",
+        "通信工程",
+        "自动化",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "辅助驾驶自动化测试工程师(27届校招)\n本科及以上学历，计算机、软件工程、电子信息、自动化、通信、车辆工程等相关专业应届毕业生。",
+      "major_requirement": "计算机、软件工程、电子信息、自动化、通信、车辆工程等相关专业应届毕业生",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C/C++",
+        "Python",
+        "软件测试基本理论",
+        "软件开发和测试流程",
+        "英文技术文档阅读"
+      ],
+      "posted_at": "2026-12-09T06:33:13",
+      "first_seen_at": "2026-12-09T19:14:42.344183",
+      "last_seen_at": "2026-12-15T19:07:46.909402"
+    },
+    {
+      "id": 1199289,
+      "title": "AI应用产品测试开发工程师-2027校园招聘(J10259)",
+      "company": "北京神舟航天软件技术股份有限公司",
+      "brand": "北京神舟航天软件技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "soe",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230647525168649030",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "电子信息类",
+        "人工智能",
+        "计算机类",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": "AI应用产品测试开发工程师-2027校园招聘(J10259)\n2027年应届毕业生，硕士及以上学历；",
+      "major_requirement": "面向计算机科学与技术/软件工程/电子信息相关专业应届毕业生\n人工智能、计算机、软件工程等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 14000,
+      "salary_max": 19000,
+      "skills": [
+        "自动化测试开发能力",
+        "测试框架、测试工具"
+      ],
+      "posted_at": "2026-12-09T03:56:37",
+      "first_seen_at": "2026-12-09T19:29:43.275539",
+      "last_seen_at": "2026-12-15T19:23:46.462995"
+    },
+    {
+      "id": 1200673,
+      "title": "2027届仿真系统开发(J49492)",
+      "company": "上海振华重工（集团）股份有限公司",
+      "brand": "上海振华重工",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://ccccltd.zhiye.com/campus/detail?jobAdId=069bf039-40de-4f7c-921d-296a242e2909",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "测控技术与仪器",
+        "电子信息工程",
+        "自动化",
+        "计算机类"
+      ],
+      "graduation_requirement": "2027届仿真系统开发(J49492)",
+      "major_requirement": "博士，计算机、自动化、电子信息工程、测控技术等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基于Matlab/Simulink/Stateflow等软件工具开发环境的控制建模、MIL/HIL/SIL测试等流程",
+        "Matlab/Simulink",
+        "C/C++/C#",
+        "Python",
+        "编写和调试自动化测试脚本",
+        "总线通讯协议",
+        "网络通信协议"
+      ],
+      "posted_at": "2026-12-09T02:17:33",
+      "first_seen_at": "2026-12-09T20:56:50.452255",
+      "last_seen_at": "2026-12-15T20:17:07.463398"
+    },
+    {
+      "id": 1199759,
+      "title": "【2027届校招】版本发布工程师（芯片_IP）",
+      "company": "芯耀辉",
+      "brand": "芯耀辉",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://geg7eg8cyc.jobs.feishu.cn/615803/position/7717136461115558182/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": "【2027届校招】版本发布工程师（芯片_IP）",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python",
+        "Shell 编程",
+        "可扩展的自动化测试框架",
+        "LEF / GDS / Netlist 及 IP 交付流程",
+        "CI/CD 集成",
+        "逻辑与问题分析能力"
+      ],
+      "posted_at": "2026-12-08T19:12:56.474000",
+      "first_seen_at": "2026-12-09T19:50:40.271704",
+      "last_seen_at": "2026-12-15T19:36:18.073114"
+    },
+    {
+      "id": 1199748,
+      "title": "【2027届校招】版本发布工程师（芯片_IP）",
+      "company": "芯耀辉",
+      "brand": "芯耀辉",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://geg7eg8cyc.jobs.feishu.cn/615803/position/7717136461115558182/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "自动化测试",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": "【2027届校招】版本发布工程师（芯片_IP）",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python / Shell 编程",
+        "可扩展的自动化测试框架",
+        "IP 领域知识",
+        "LEF / GDS / Netlist 及 IP 交付流程",
+        "CI/CD 集成",
+        "逻辑与问题分析能力"
+      ],
+      "posted_at": "2026-12-08T19:12:56.474000",
+      "first_seen_at": "2026-12-09T19:50:25.927195",
+      "last_seen_at": "2026-12-15T19:35:56.566988"
+    },
+    {
+      "id": 1196304,
+      "title": "产品测试工程师-campus-2027",
+      "company": "经纬恒润",
+      "brand": "经纬恒润",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2gRLOB3IjPmt4aTKh91Uy2mU.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/jingweihengrun/168294#/job/4e87f815-f7de-4bf2-bace-e13f8e340796",
+      "status": "open",
+      "cities": [
+        "北京",
+        "天津"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "产品测试工程师-campus-2027",
+      "major_requirement": "本科及以上学历，计算机、软件工程或相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "编程/脚本语言（Python/Java/Shell等）",
+        "常用测试工具及框架",
+        "逻辑分析能力与问题定位能力",
+        "复杂模块的测试设计",
+        "大模型等AI技术的基本原理与能力边界",
+        "使用AI工具辅助测试工作",
+        "对AI生成结果保持批判性验证",
+        "从测试策略、工具链、流程中发现问题并提出改进方案"
+      ],
+      "posted_at": "2026-12-07T10:49:50",
+      "first_seen_at": "2026-12-07T21:28:19.313883",
+      "last_seen_at": "2026-12-15T19:49:40.580919"
+    },
+    {
+      "id": 1194856,
+      "title": "SD-WAN测试开发工程师（2027届校招）",
+      "company": "南凌科技股份有限公司",
+      "brand": "南凌科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rApM432An0P2lQiqG1GSHQX.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.ivvajob.com/company/nanling/899l5m0M244#/positionDetail?positionId=95417&wt=1&token=899l5m0M244",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "工学",
+        "通信工程"
+      ],
+      "graduation_requirement": "SD-WAN测试开发工程师（2027届校招）",
+      "major_requirement": "本科及以上学历，计算机网络、通信工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "计算机网络与操作系统等专业课程基础",
+        "编程语言",
+        "代码编写经验",
+        "TCP/IP协议栈",
+        "路由交换原理",
+        "OSPF/BGP协议机制",
+        "Linux常用操作",
+        "问题分析与排查能力"
+      ],
+      "posted_at": "2026-12-06T16:00:00",
+      "first_seen_at": "2026-12-07T19:34:39.995922",
+      "last_seen_at": "2026-12-15T19:20:23.512265"
+    },
+    {
+      "id": 1192202,
+      "title": "校招-智能辅助驾驶测试开发工程师",
+      "company": "蔚来",
+      "brand": "蔚来",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://nio.jobs.feishu.cn/campus/position/7715350519338584339/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "计算机类"
+      ],
+      "graduation_requirement": "校招-智能辅助驾驶测试开发工程师",
+      "major_requirement": "本科及以上学历，计算机、深度学习、模式识别、计算机视觉、图像处理等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C++或Python中的一种",
+        "Linux操作系统",
+        "Python/Shell等脚本语言"
+      ],
+      "posted_at": "2026-12-03T23:45:37.055000",
+      "first_seen_at": "2026-12-04T19:35:26.715836",
+      "last_seen_at": "2026-12-15T19:25:12.257816"
+    },
+    {
+      "id": 1192160,
+      "title": "校招-智能辅助驾驶测试开发工程师",
+      "company": "蔚来",
+      "brand": "蔚来",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://nio.jobs.feishu.cn/campus/position/7715350519338584339/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "计算机类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "校招-智能辅助驾驶测试开发工程师",
+      "major_requirement": "本科及以上学历，计算机、深度学习、模式识别、计算机视觉、图像处理等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C++或Python",
+        "Linux操作系统",
+        "Python/Shell等脚本语言"
+      ],
+      "posted_at": "2026-12-03T23:45:37.055000",
+      "first_seen_at": "2026-12-04T19:33:08.633062",
+      "last_seen_at": "2026-12-15T19:24:12.027726"
+    },
+    {
+      "id": 1190078,
+      "title": "校招-智驾测试工程师(J18312)",
+      "company": "零跑汽车",
+      "brand": "零跑汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=815849e9-4931-417f-84a7-c52c46cc0657",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "功能测试",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "电子信息工程",
+        "自动化",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，计算机科学与技术、软件工程、电子信息工程、自动化等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python/C/C++至少一种编程语言",
+        "Shell脚本"
+      ],
+      "posted_at": "2026-12-03T10:05:03",
+      "first_seen_at": "2026-12-03T18:37:07.263072",
+      "last_seen_at": "2026-12-15T21:44:20.047663"
+    },
+    {
+      "id": 1190082,
+      "title": "校招-智能座舱测试工程师（验收）(J17998)",
+      "company": "零跑汽车",
+      "brand": "零跑汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=b0b65900-c04b-4d7d-b7bf-2f2f337d80f9",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "功能测试",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "电子信息类",
+        "电子信息工程",
+        "自动化"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，电子信息、自动化、车辆工程等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "汽车电子通信协议",
+        "CAN",
+        "CANFD",
+        "Ethernet",
+        "测试流程",
+        "测试用例编写方法",
+        "测试环境搭建方法",
+        "数据分析能力",
+        "问题定位能力"
+      ],
+      "posted_at": "2026-12-03T09:58:37",
+      "first_seen_at": "2026-12-03T18:37:07.263072",
+      "last_seen_at": "2026-12-15T21:44:20.047663"
+    },
+    {
+      "id": 1190084,
+      "title": "校招-智能车控测试工程师方向(验收)(J17997)",
+      "company": "零跑汽车",
+      "brand": "零跑汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=277f0164-a9d3-44f8-9196-40a67876af3b",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "自动化测试",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "电子信息类",
+        "电子信息工程",
+        "自动化"
+      ],
+      "graduation_requirement": "校招-智能车控测试工程师方向(验收)(J17997)",
+      "major_requirement": "本科及以上学历，电子信息、自动化、车辆工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "汽车电子通信协议，如CAN、CANFD、Ethernet等",
+        "测试流程",
+        "测试用例编写方法",
+        "测试环境搭建方法",
+        "数据分析能力",
+        "问题定位能力"
+      ],
+      "posted_at": "2026-12-03T09:55:26",
+      "first_seen_at": "2026-12-03T18:37:07.263072",
+      "last_seen_at": "2026-12-15T21:44:20.047663"
+    },
+    {
+      "id": 1190086,
+      "title": "校招-智驾台架测试工程师（底软）(J17994)",
+      "company": "零跑汽车",
+      "brand": "零跑汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=c4117899-60be-4920-837d-a344d793844f",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "软件测试",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "电子信息类",
+        "电子信息工程",
+        "自动化"
+      ],
+      "graduation_requirement": "校招-智驾台架测试工程师（底软）(J17994)",
+      "major_requirement": "本科及以上学历，电子信息、自动化、车辆工程等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "智能驾驶架构",
+        "相关传感器",
+        "汽车电子通信协议",
+        "CAN",
+        "CANFD",
+        "Ethernet",
+        "测试流程",
+        "测试用例编写方法",
+        "测试环境搭建方法",
+        "CAN使用经验",
+        "数据分析能力",
+        "问题定位能力"
+      ],
+      "posted_at": "2026-12-03T09:44:30",
+      "first_seen_at": "2026-12-03T18:37:07.263072",
+      "last_seen_at": "2026-12-15T21:44:20.047663"
+    },
+    {
+      "id": 1186209,
+      "title": "RISC-V性能/系统验证工程师",
+      "company": "北电数智",
+      "brand": "北电数智",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3DHM7A3g6bPdOPPf18DgIu.ico",
+      "company_tags": [
+        "unicorn",
+        "ai_startup"
+      ],
+      "url": "https://caz6yhvgk5z.jobs.feishu.cn/bedi/position/7714524066623883571/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "微电子科学与工程",
+        "自动化",
+        "计算机类",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": "应届本科及以上学历，计算机、软件工程、自动化、微电子等相关专业，不要求全职工作年限。",
+      "major_requirement": "计算机、软件工程、自动化、微电子等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "不要求全职工作年限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python 或 C/C++",
+        "数据结构",
+        "数据库",
+        "计算机基础",
+        "Linux",
+        "SQL",
+        "Git",
+        "Shell 脚本",
+        "HTML/JavaScript",
+        "一种前端框架",
+        "功能验证、性能测试或缺陷复现的基本流程"
+      ],
+      "posted_at": "2026-12-01T18:15:39.251000",
+      "first_seen_at": "2026-12-03T16:37:58.761779",
+      "last_seen_at": "2026-12-15T19:28:03.429138"
+    },
+    {
+      "id": 1185675,
+      "title": "EMC及电性能开发测试工程师-2027届",
+      "company": "小米集团",
+      "brand": "小米",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://mi.jobs.feishu.cn/internship/position/7714513095796885769/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "EMC及电性能开发测试工程师-2027届",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "AI运用能力",
+        "skill识别和编写能力"
+      ],
+      "posted_at": "2026-12-01T17:35:31.632000",
+      "first_seen_at": "2026-12-03T16:29:29.959309",
+      "last_seen_at": "2026-12-15T19:21:09.501793"
+    },
+    {
+      "id": 1183742,
+      "title": "初级软件测试工程师",
+      "company": "七十迈",
+      "brand": "七十迈",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/18sjzXIMfag2TZwFX4qJd6C.ico",
+      "company_tags": [],
+      "url": "https://70mai.zhiye.com/campus/detail?jobAdId=b888d12f-724a-415d-b089-2994827dbaf8",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "软件测试",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "电子信息类",
+        "通信工程",
+        "自动化",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，计算机、软件工程、电子信息、通信工程、自动化等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "计算机基础知识",
+        "操作系统、计算机网络及软件工程相关知识",
+        "编程语言，如Python、C/C++、Java等",
+        "编程及调试能力",
+        "软件测试的基本理论、方法及流程",
+        "问题分析能力"
+      ],
+      "posted_at": "2026-11-30T17:39:01",
+      "first_seen_at": "2026-11-30T23:14:53.667692",
+      "last_seen_at": "2026-12-15T19:53:45.398084"
+    },
+    {
+      "id": 1180422,
+      "title": "汽车测试技术研发专家(J10072)",
+      "company": "广州虹科电子科技有限公司",
+      "brand": "广州虹科电子科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kOYxX4ihbL525fijTAZx0v.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229366929398173688",
+      "status": "open",
+      "cities": [
+        "上海",
+        "苏州",
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试经理",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "车辆工程",
+        "电子信息工程",
+        "通信工程",
+        "自动化"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "博士学历，汽车工程、车辆工程、电子信息工程、自动化、通信工程等相关专业；研究方向需聚焦汽车通信协议测试、新能源三电测试或汽车电子系统验证，且有相关领域关键前沿产出（高水平论文、专利、核心技术突破项目）。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "汽车通信协议测试",
+        "新能源三电测试",
+        "汽车电子系统验证",
+        "汽车整车通信测试原理",
+        "三电系统测试方法",
+        "行业主流测试标准与设备（如 PCAN 系列、车载以太网交换机）",
+        "CAN",
+        "LIN",
+        "车载以太网",
+        "TSN",
+        "前沿技术洞察与落地能力",
+        "需求挖掘与方案设计",
+        "问题分析与难点攻克能力",
+        "英文读写能力"
+      ],
+      "posted_at": "2026-11-30T15:55:31",
+      "first_seen_at": "2026-11-30T19:00:18.136778",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1182979,
+      "title": "自动驾驶闭环仿真与评测工程师（初级 / 研发助理）",
+      "company": "经纬恒润",
+      "brand": "经纬恒润",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2gRLOB3IjPmt4aTKh91Uy2mU.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/jingweihengrun/168299#/job/fb2d0909-2b50-4652-b783-d9dad361d4f5",
+      "status": "open",
+      "cities": [
+        "天津"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "自动化",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "学历与专业： 计算机、软件工程、自动化、车辆工程等相关专业本科及以上学历（欢迎优秀应届生）。",
+      "major_requirement": "计算机、软件工程、自动化、车辆工程等相关专业本科及以上学历（欢迎优秀应届生）",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python 开发能力",
+        "NumPy、Pandas、Matplotlib 等数据处理与可视化工具",
+        "C++ 基础",
+        "Linux 常用操作",
+        "Git、Docker、Protobuf 等基础研发工具链",
+        "自动驾驶基本流程",
+        "基础的数学与运动学常识（如坐标系转换、速度/加速度/曲率等概念）"
+      ],
+      "posted_at": "2026-11-30T11:08:14",
+      "first_seen_at": "2026-11-30T21:23:31.259346",
+      "last_seen_at": "2026-12-15T19:49:27.399976"
+    },
+    {
+      "id": 1183787,
+      "title": "测试工程师",
+      "company": "潮宏基",
+      "brand": "潮宏基",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1BMf252KNZe52TrCvj999OO.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://chjgroup.zhiye.com/campus/detail?jobAdId=8ef3752e-4733-4eb5-b24c-3fe24b922c1f",
+      "status": "open",
+      "cities": [
+        "汕头"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "汕头"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "功能测试",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "计算机类"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "本科及以上学历，专业不限，计算机相关专业优先",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office（Excel 数据整理、文档撰写）"
+      ],
+      "posted_at": "2026-11-30T09:05:51",
+      "first_seen_at": "2026-11-30T23:18:27.442073",
+      "last_seen_at": "2026-12-15T20:34:39.287164"
+    },
+    {
+      "id": 1179029,
+      "title": "软件测试工程师(J14523)",
+      "company": "北京汽车股份有限公司",
+      "brand": "北汽集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://baicgroup.zhiye.com/social/detail?jobAdId=a7b55777-3c72-4e11-8021-1a59c83fd352",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "软件测试",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "通信工程",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "2027 届硕士及以上学历，车辆工程、计算机、软件工程、通信工程等相关专业。",
+      "major_requirement": "2027 届硕士及以上学历，车辆工程、计算机、软件工程、通信工程等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6500,
+      "salary_max": 9500,
+      "skills": [
+        "单片机",
+        "嵌入式控制器软硬件开发"
+      ],
+      "posted_at": "2026-11-27T18:43:13",
+      "first_seen_at": "2026-11-27T22:18:53.284530",
+      "last_seen_at": "2026-12-15T20:05:26.028227"
+    },
+    {
+      "id": 1180508,
+      "title": "汽车测试技术研发专家(J10072)",
+      "company": "广州虹科电子科技有限公司",
+      "brand": "广州虹科电子科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kOYxX4ihbL525fijTAZx0v.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228944834423951351",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海",
+        "苏州",
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "车辆工程",
+        "电子信息工程",
+        "通信工程",
+        "自动化"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "博士学历，汽车工程、车辆工程、电子信息工程、自动化、通信工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "汽车整车通信测试原理",
+        "三电系统测试方法",
+        "行业主流测试标准与设备（如 PCAN 系列、车载以太网交换机）",
+        "前沿技术洞察与落地能力",
+        "需求挖掘与方案设计",
+        "问题分析与难点攻克能力",
+        "英文读写能力"
+      ],
+      "posted_at": "2026-11-27T18:02:28",
+      "first_seen_at": "2026-11-30T19:00:18.136778",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1178823,
+      "title": "27届-AE工程师（上海）",
+      "company": "精智达",
+      "brand": "精智达",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/40xME0SZtOk1dF3Fuj0oC5.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/seichitech/140888#/job/6300e4f5-8f03-47d5-bd42-15da1d73b844",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "电子信息类",
+        "通信工程",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "27届-AE工程师（上海）",
+      "major_requirement": "计算机、软件工程、通信工程、电子信息等相关专业本科及以上学历",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "电路理论知识",
+        "数电/模电相关领域概念",
+        "C/C++开发经验",
+        "shell脚本",
+        "git操作",
+        "makefile编译软件开发",
+        "软件开发/调试流程",
+        "编程基础",
+        "编译",
+        "常用问题定位工具",
+        "office/WPS",
+        "数据统计、筛选、分析以及总结报告的撰写"
+      ],
+      "posted_at": "2026-11-27T17:11:34",
+      "first_seen_at": "2026-11-27T21:37:09.485931",
+      "last_seen_at": "2026-12-15T20:25:00.695940"
+    },
+    {
+      "id": 1176407,
+      "title": "测试工程师",
+      "company": "齐物科技",
+      "brand": "齐物科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2s3JOj1q3RQCF2uCT47QyLk.png",
+      "company_tags": [],
+      "url": "https://qwkj.zhiye.com/campus/detail?jobAdId=397cba38-13c2-4c8e-82c4-92b0aac3b422",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试工程师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "电子信息类",
+        "通信工程",
+        "自动化",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "2027届统招本科及以上学历，计算机、软件工程、电子信息、电子工程、自动化、通信工程等相关专业",
+      "major_requirement": "2027届统招本科及以上学历，计算机、软件工程、电子信息、电子工程、自动化、通信工程等相关专业；在校成绩优异、持有相关竞赛奖项者优先。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "软硬件测试基础理论、核心方法及完整测试流程",
+        "测试方法论基础",
+        "Python/Java/JavaScript任意一种编程语言",
+        "技术文档撰写能力",
+        "英文技术文档阅读能力"
+      ],
+      "posted_at": "2026-11-26T11:35:50",
+      "first_seen_at": "2026-11-26T23:24:55.145369",
+      "last_seen_at": "2026-12-15T22:02:50.988510"
+    },
+    {
+      "id": 1172879,
+      "title": "27届校招-助理软件测试工程师（农业）",
+      "company": "移远通信",
+      "brand": "移远通信",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1EjxuRE1Qp95sV5L1LLM5D.jpg",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/quectel/65934#/job/c6750a8a-3516-46a1-b6fb-4a1cfee9264b",
+      "status": "open",
+      "cities": [
+        "合肥"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "软件测试",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "自动化",
+        "计算机类"
+      ],
+      "graduation_requirement": "27届校招-助理软件测试工程师（农业）\n电子、计算机、自动化或相关专业本科及以上学历，应届毕业生；",
+      "major_requirement": "电子、计算机、自动化或相关专业本科及以上学历，应届毕业生；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "CET-4",
+        "编写测试用例",
+        "执行测试",
+        "逻辑分析能力",
+        "问题定位能力"
+      ],
+      "posted_at": "2026-11-25T14:11:59",
+      "first_seen_at": "2026-11-25T21:30:19.220743",
+      "last_seen_at": "2026-12-15T20:05:09.813985"
+    },
+    {
+      "id": 1168747,
+      "title": "【27届校招】质量运营培训生（软件质量管理）",
+      "company": "小鹏汽车",
+      "brand": "小鹏汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7711685724391180571/detail",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "电子信息类",
+        "通信工程",
+        "自动化",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": "【27届校招】质量运营培训生（软件质量管理）\n学历专业： 2027届本科及以上学历，软件工程、计算机科学与技术、电子信息、自动化、通信工程、车辆工程等相关专业。",
+      "major_requirement": "学历专业： 2027届本科及以上学历，软件工程、计算机科学与技术、电子信息、自动化、通信工程、车辆工程等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "软件工程基础知识",
+        "软件开发生命周期",
+        "需求分析",
+        "架构设计",
+        "编码实现",
+        "软件测试",
+        "集成验证",
+        "版本发布",
+        "ASPICE、CMMI、ISO 26262、ISO/IEC 12207 等软件研发及质量管理相关标准",
+        "软件 V 模型及过程能力评估方法",
+        "质量管理基本方法",
+        "流程梳理",
+        "过程审核",
+        "问题分析",
+        "根因分析",
+        "持续改进",
+        "Office 办公软件",
+        "数据分析",
+        "文档编写",
+        "英语读写能力",
+        "英文沟通能力"
+      ],
+      "posted_at": "2026-11-24T10:45:48.886000",
+      "first_seen_at": "2026-11-24T20:42:55.433255",
+      "last_seen_at": "2026-12-15T19:36:05.665136"
+    },
+    {
+      "id": 1169031,
+      "title": "软件测试开发OD岗（外包岗位）",
+      "company": "河南汇融国际猎头有限公司",
+      "brand": "河南汇融国际猎头",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4dAo7B1LA0V5477b014DBOg9.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228497245345942673",
+      "status": "open",
+      "cities": [
+        "深圳",
+        "东莞",
+        "上海",
+        "西安",
+        "成都",
+        "武汉",
+        "杭州",
+        "苏州",
+        "南京",
+        "北京",
+        "长沙",
+        "济南"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "东莞"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "陕西",
+          "city": "西安"
+        },
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        },
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        },
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        },
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        },
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "济南"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "bachelor",
+      "years_min": 1,
+      "years_max": 0,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "计算机类"
+      ],
+      "graduation_requirement": "学历：国家统招本科及以上25/26届毕业生，学信网可查；不接受专升本、非正规渠道学历、在读博士 / 第二学位。",
+      "major_requirement": "仅限理工科类，计算机相关专业优先。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "1_3",
+      "experience_requirement": "具备至少一年全职工作经历（以社保缴纳记录为依据）",
+      "graduation_years": [
+        2025,
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C、C++、Python 至少一门编程语言",
+        "数据结构、基础算法相关知识",
+        "Linux 操作系统",
+        "计算机网络、操作系统、数据库等计算机基础理论"
+      ],
+      "posted_at": "2026-11-24T00:00:00",
+      "first_seen_at": "2026-11-24T21:25:01.101768",
+      "last_seen_at": "2026-12-15T19:17:22.665285"
+    },
+    {
+      "id": 1166217,
+      "title": "公司直属-信息技术部-AI测试工程师-2027届(J16692)",
+      "company": "国金证券",
+      "brand": "国金证券",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/0c0a868ffc843b1dba5727f01e1710047af5562e3eda48807bcb5ab92bf96b8d.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://gjzq.zhiye.com/campus/detail?jobAdId=b97f21b9-45d0-413e-8293-871741f6df5c",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试工程师",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "人工智能",
+        "自动化",
+        "计算机类"
+      ],
+      "graduation_requirement": "公司直属-信息技术部-AI测试工程师-2027届(J16692)\n2027届应届毕业生，硕士及以上学历，需求专业：计算机、自动化、人工智能、数学、统计学等相关专业；",
+      "major_requirement": "2027届应届毕业生，硕士及以上学历，需求专业：计算机、自动化、人工智能、数学、统计学等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "编程语言",
+        "Pytest",
+        "JUnit",
+        "自动化脚本开发与调试能力",
+        "计算机基础知识",
+        "数据结构",
+        "算法",
+        "操作系统",
+        "计算机网络",
+        "软件测试基本理论与流程",
+        "机器学习、深度学习基本原理",
+        "AI智能框架使用",
+        "TensorFlow",
+        "PyTorch",
+        "ONNX",
+        "AI框架的基础操作",
+        "AI模型调试",
+        "测试数据处理",
+        "AI自动化测试工具使用",
+        "持续集成/交付（CI/CD）",
+        "Selenium",
+        "JMeter",
+        "问题分析与定位能力"
+      ],
+      "posted_at": "2026-11-23T16:07:10",
+      "first_seen_at": "2026-11-23T22:29:40.838125",
+      "last_seen_at": "2026-12-15T21:14:43.909263"
+    },
+    {
+      "id": 1166227,
+      "title": "集团职能总部-产品网络安全测试工程师【2027届校招】(J21349)",
+      "company": "赛力斯集团股份有限公司",
+      "brand": "赛力斯集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TWsvF1n4Wi22YM4Le48THzJ.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://sokon.zhiye.com/campus/detail?jobAdId=65294d28-bed5-405b-817e-1ffd19e53f06",
+      "status": "open",
+      "cities": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "渗透测试",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "工学",
+        "车辆工程",
+        "网络安全与执法"
+      ],
+      "graduation_requirement": "集团职能总部-产品网络安全测试工程师【2027届校招】(J21349)",
+      "major_requirement": "硕士学历应届毕业生，网络安全、车辆工程、通信技术、软件开发等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "智能网联汽车电子电器架构",
+        "通讯协议",
+        "诊断",
+        "网络安全技术",
+        "密钥",
+        "证书",
+        "HSM",
+        "TEE",
+        "加解密安全通信",
+        "权限访问控制",
+        "IDA",
+        "JEB",
+        "APKtool",
+        "固件逆向分析",
+        "汽车网络安全标准法规",
+        "R155",
+        "GB44495",
+        "ISO21434"
+      ],
+      "posted_at": "2026-11-23T14:11:05",
+      "first_seen_at": "2026-11-23T22:30:42.560186",
+      "last_seen_at": "2026-12-15T22:08:59.654176"
+    },
+    {
+      "id": 1165641,
+      "title": "测发设计师（2027届）(J11604)",
+      "company": "上海航天设备制造总厂有限公司",
+      "brand": "上海航天设备制造总厂",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ovoSJ4yLHMa32Nhnh1x8vPw.svg",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228321658778160265",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试工程师",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械电子工程",
+        "电气类",
+        "通信工程",
+        "自动化",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "测发设计师（2027届）(J11604)",
+      "major_requirement": "电气/电子工程、自动化、控制工程、机械电子工程、计算机、软件及通信工程相关专业，硕士学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 21000,
+      "salary_max": 25000,
+      "skills": [
+        "电气电子相关专业知识",
+        "设计工作能力",
+        "AUTOCAD",
+        "Altium",
+        "office",
+        "主流编程语言(C、PYTHON等)"
+      ],
+      "posted_at": "2026-11-23T10:51:57",
+      "first_seen_at": "2026-11-23T21:33:46.721383",
+      "last_seen_at": "2026-12-15T19:23:46.462995"
+    },
+    {
+      "id": 1163491,
+      "title": "测试工程师",
+      "company": "深圳市科皓信息技术有限公司",
+      "brand": "深圳市科皓信息技术",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228256590409501854",
+      "status": "open",
+      "cities": [
+        "南昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "南昌"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "专业相关",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [],
+      "posted_at": "2026-11-23T00:00:00",
+      "first_seen_at": "2026-11-23T19:00:18.922099",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1162707,
+      "title": "测试工程师",
+      "company": "江药集团有限公司",
+      "brand": "江药集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/wxTaM2R5jeJ1CDoRiAl9ZC.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228256614367366302",
+      "status": "open",
+      "cities": [
+        "南昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "南昌"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "功能测试",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有一定的web端、APP端、CS端产品的测试用例编写和测试经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 3500,
+      "salary_max": 4500,
+      "skills": [
+        "web端、APP端、CS端产品的测试用例编写"
+      ],
+      "posted_at": "2026-11-23T00:00:00",
+      "first_seen_at": "2026-11-22T19:00:23.157948",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1161998,
+      "title": "网络安全测评工程师（兼顾软件测评）",
+      "company": "中国船舶集团有限公司第七〇四研究所",
+      "brand": "中国船舶集团有限公司第七〇四研究所",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4rXBXL2txsZx2UDyNd2e6DOZ.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://xiaoyuan.zhaopin.com/job/CCL1226837610J40911705605",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "渗透测试",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "自动化",
+        "计算机类",
+        "软件工程",
+        "网络安全与执法"
+      ],
+      "graduation_requirement": "（1）网络安全、软件工程、计算机、通信电子、自动化等相关专业应届毕业生。",
+      "major_requirement": "（1）网络安全、软件工程、计算机、通信电子、自动化等相关专业应届毕业生。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 15000,
+      "skills": [
+        "Windows、Linux、VxWorks、麒麟等操作系统",
+        "C/C++编程语言",
+        "Python等常用编程语言",
+        "TCP/IP、CAN、Modbus等通信接口和通信协议",
+        "软件开发能力",
+        "单片机、DSP、ARM嵌入式芯片及相关软件开发工具",
+        "Keil、CCS",
+        "Visual Studio、QT等开发平台",
+        "LoadRunner、DataFactory、Testbed或Klocwork等常规测试工具",
+        "文档审查、代码安全审计、安全策略审计等网络安全测评类型",
+        "测评流程、方法和技术要求",
+        "常见网络安全漏洞原理及检测方法",
+        "漏洞扫描、渗透测试、代码审计等相关工具",
+        "代码阅读、安全问题分析与复测能力",
+        "第三方软件测评和网络安全测评流程",
+        "网络安全相关法律法规、标准规范"
+      ],
+      "posted_at": "2026-11-21T11:19:57.385000",
+      "first_seen_at": "2026-11-21T19:01:06.590068",
+      "last_seen_at": "2026-12-15T19:07:21.194743"
+    },
+    {
+      "id": 1160218,
+      "title": "软件开发（博士）",
+      "company": "中国电气装备集团有限公司",
+      "brand": "中国电气装备集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4gp5Ea4efjLt1SxTWv3OeXVo.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=7964576&jobid=174289326",
+      "status": "open",
+      "cities": [
+        "许昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "许昌"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "电子信息类",
+        "计算机类"
+      ],
+      "graduation_requirement": "经验要求：在校生/应届生",
+      "major_requirement": "专业要求：计算机、电子信息",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生/应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 300000,
+      "salary_max": 500000,
+      "skills": [],
+      "posted_at": "2026-11-20T18:47:10",
+      "first_seen_at": "2026-11-20T20:27:08.462543",
+      "last_seen_at": "2026-12-15T19:33:33.838981"
+    },
+    {
+      "id": 1161174,
+      "title": "SW Automation (Campus)",
+      "company": "大众汽车（中国）投资有限公司",
+      "brand": "大众汽车投资",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/syJGC19UFbF4oj1lG13M3Bb.svg",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/vwa/118095#/job/e1494e56-f653-4ef9-906d-b80b624eebb6",
+      "status": "open",
+      "cities": [
+        "合肥"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "自动化测试",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": "SW Automation (Campus)",
+      "major_requirement": "Master’s degree in automotive/ electrical/ industrial engineering, computing or similar",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "automation scripts capabilities",
+        "test process",
+        "test cases design",
+        "test execution",
+        "Shell/Perl/Python",
+        "C++",
+        "Java",
+        "linux commands",
+        "Database"
+      ],
+      "posted_at": "2026-11-20T13:39:04",
+      "first_seen_at": "2026-11-20T21:56:42.128154",
+      "last_seen_at": "2026-12-15T21:00:10.359733"
+    },
+    {
+      "id": 1161130,
+      "title": "27届校招-助理测试开发工程师",
+      "company": "移远通信",
+      "brand": "移远通信",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1EjxuRE1Qp95sV5L1LLM5D.jpg",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/quectel/65934#/job/afc6de6c-1da9-4d31-8cd7-99a84d7bf53c",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "电子信息类",
+        "通信工程",
+        "自动化",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "27届校招-助理测试开发工程师\n学历与专业： 2027届统招本科及以上学历，电子信息、自动化、通信工程、计算机科学、机电一体化等相关专业。",
+      "major_requirement": "2027届统招本科及以上学历，电子信息、自动化、通信工程、计算机科学、机电一体化等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "编程语言",
+        "嵌入式系统",
+        "主流MCU架构（如ARM Cortex-M）",
+        "FreeRTOS/RT-Thread 等实时操作系统",
+        "嵌入式Linux开发基础",
+        "常见硬件通信协议（如 UART、I2C、SPI、CAN）",
+        "Agent底层原理",
+        "Agent应用开发框架，例如DeepAgent/LangGraph等",
+        "RAG流程",
+        "结构化、鲁棒性强的 System Prompt",
+        "CoT、ReAct、Reflection 等提示词范式",
+        "英语读写能力",
+        "CET4"
+      ],
+      "posted_at": "2026-11-20T13:24:20",
+      "first_seen_at": "2026-11-20T21:55:06.769927",
+      "last_seen_at": "2026-12-15T20:05:09.813985"
+    },
+    {
+      "id": 1158719,
+      "title": "测试开发工程师",
+      "company": "卡斯柯信号有限公司",
+      "brand": "卡斯柯信号",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4463Cf3RzDkP34UokW14cH64.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227919127950396572",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "软件测试",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "数学类",
+        "电子信息类",
+        "通信工程",
+        "自动化",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "计算机、通信、自动化、软件工程、电子信息、数学等相关专业，本科及以上学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "软件工程基本原理",
+        "软件/硬件测试的方法和技术",
+        "模拟电路",
+        "数字电路基础知识",
+        "黑盒，白盒，自动化测试工具",
+        "基本测试理论",
+        "测试流程",
+        "测试需求分析",
+        "用例设计"
+      ],
+      "posted_at": "2026-11-20T00:00:00",
+      "first_seen_at": "2026-11-20T19:00:19.150705",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1158296,
+      "title": "整机测试工程师(J10544)",
+      "company": "吉翼具身智能",
+      "brand": "吉翼具身智能",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://jiyijushen.zhiye.com/campus/detail?jobAdId=fd741170-fcb6-45ed-b996-253a4341e4db",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "软件测试",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "机械电子工程",
+        "电子信息类",
+        "自动化",
+        "机器人工程",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "本科及以上，机器人工程、自动化、控制科学与工程、计算机、软件工程、电子信息、机械电子等相关专业，应届毕业生。",
+      "major_requirement": "本科及以上，机器人工程、自动化、控制科学与工程、计算机、软件工程、电子信息、机械电子等相关专业，应届毕业生。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Linux基础操作",
+        "Python",
+        "基础软件测试思维",
+        "缺陷管理流程",
+        "问题定位与日志分析能力"
+      ],
+      "posted_at": "2026-11-19T15:29:42",
+      "first_seen_at": "2026-11-19T23:24:26.240152",
+      "last_seen_at": "2026-12-15T21:48:47.028142"
+    },
+    {
+      "id": 1157422,
+      "title": "147教员岗",
+      "company": "中航通飞华南飞机工业有限公司",
+      "brand": "中航通飞华南飞机工业",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2rmeTF41rhVSYJZj01gN7r2.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227774819247066500",
+      "status": "open",
+      "cities": [
+        "珠海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "珠海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "软件测试",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6666,
+      "salary_max": 18000,
+      "skills": [],
+      "posted_at": "2026-11-19T00:00:00",
+      "first_seen_at": "2026-11-19T21:49:45.410708",
+      "last_seen_at": "2026-12-15T19:01:41.893091"
+    },
+    {
+      "id": 1151285,
+      "title": "功能测试与验证工程师（2027校招）",
+      "company": "国望光学",
+      "brand": "国望光学",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1iWlK02MamOM6SO452kRihD.ico",
+      "company_tags": [],
+      "url": "https://wecruit.hotjob.cn/SU68392ea2ed91a2307e2a97a1/mc/position/detail?postId=6afd041b80d178ea73aefbfd&recruitType=1",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "功能测试",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "仪器类",
+        "测控技术与仪器",
+        "自动化"
+      ],
+      "graduation_requirement": "功能测试与验证工程师（2027校招）",
+      "major_requirement": "学历要求：硕士，自动化、控制、测控、仪器等相关理工科专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "控制理论和伺服控制系统相关专业知识",
+        "常用数据处理软件",
+        "模电、数电相关技术"
+      ],
+      "posted_at": "2026-11-18T09:49:09",
+      "first_seen_at": "2026-11-18T02:05:09.504396",
+      "last_seen_at": "2026-12-12T09:51:15.847789"
+    },
+    {
+      "id": 1151065,
+      "title": "低温测控实验助理工程师",
+      "company": "量旋科技",
+      "brand": "量旋科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/18dKcoiAst01iWi3bijhg1.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://spinq.zhiye.com/campus/detail?jobAdId=95844ad0-dce0-43f7-b2bb-e82a410908bf",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 1,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "物理学",
+        "电子信息类",
+        "通信工程",
+        "自动化"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，物理学、电子工程、微波工程、通信工程、自动化、仪器科学等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "1_3",
+      "experience_requirement": "1年",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 12000,
+      "salary_max": 15000,
+      "skills": [
+        "数据记录和文档整理能力",
+        "Excel、Word 等办公软件"
+      ],
+      "posted_at": "2026-11-17T14:00:32",
+      "first_seen_at": "2026-11-17T23:39:40.224628",
+      "last_seen_at": "2026-12-15T22:16:26.313525"
+    },
+    {
+      "id": 1147525,
+      "title": "汽车通讯测试开发专家(J10080)",
+      "company": "广州虹科电子科技有限公司",
+      "brand": "广州虹科电子科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kOYxX4ihbL525fijTAZx0v.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227450350053886112",
+      "status": "open",
+      "cities": [
+        "上海",
+        "苏州",
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "测控技术与仪器",
+        "电子信息工程",
+        "自动化"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "专业方向为汽车电子、电子信息工程、自动化、测控技术与仪器等相关领域，研究或工作方向需聚焦汽车通讯测试、车载协议相关领域。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "汽车通讯协议（CAN/LIN/Ethernet/AUTOSAR/DOIP/TSN/DDS等）与测试原理",
+        "主流通讯测试工具（Vector CANoe/CANalyzer、dSPACE 通讯仿真模块、NI TestStand）",
+        "自研通讯测试工具开发能力",
+        "CAPL/Python/C++ 编程",
+        "通讯自动化测试框架",
+        "汽车通讯测试流程与 ISO 26262 功能安全标准"
+      ],
+      "posted_at": "2026-11-17T00:00:00",
+      "first_seen_at": "2026-11-17T19:00:19.956593",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    }
+  ]
+}
