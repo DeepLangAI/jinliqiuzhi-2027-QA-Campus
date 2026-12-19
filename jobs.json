@@ -1,10 +1,284 @@
 {
-  "updated": "2026-12-18",
-  "from": "2026-11-19",
+  "updated": "2026-12-19",
+  "from": "2026-11-20",
   "jobs": [
     {
+      "id": 1216298,
+      "title": "【27届】服务器测试工程师",
+      "company": "软通动力",
+      "brand": "软通动力",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3pCiVE3Pcctc3ETNxh3llmop.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://career.isoftstone.com/talent/htmls/xiaozhaozhiweixiangqing/index.html?id=P26121517131900001&recruitType=1",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "硬件测试",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "电子信息工程",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": "【27届】服务器测试工程师\n本科及以上学历，计算机科学与技术、软件工程、电子信息工程等相关专业应届毕业生；",
+      "major_requirement": "本科及以上学历，计算机科学与技术、软件工程、电子信息工程等相关专业应届毕业生；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校/应届",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "服务器组成与工作原理",
+        "BIOS/BMC",
+        "服务器开发测试流程",
+        "Linux/Windows操作系统使用及配置",
+        "常见异常与日志的分析定位",
+        "Python",
+        "Selenium",
+        "JMeter",
+        "Node.js",
+        "问题记录",
+        "文档输出",
+        "沟通能力"
+      ],
+      "posted_at": "2026-12-18T03:25:26",
+      "first_seen_at": "2026-12-18T20:56:22.032278",
+      "last_seen_at": "2026-12-18T21:08:38.493283"
+    },
+    {
+      "id": 1216296,
+      "title": "【27届】Diag开发工程师",
+      "company": "软通动力",
+      "brand": "软通动力",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3pCiVE3Pcctc3ETNxh3llmop.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://career.isoftstone.com/talent/htmls/xiaozhaozhiweixiangqing/index.html?id=P26121517230600001&recruitType=1",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "电子信息类",
+        "微电子科学与工程",
+        "计算机类"
+      ],
+      "graduation_requirement": "【27届】Diag开发工程师\n本科及以上学历，计算机、电子信息、微电子等相关专业应届毕业生，底层软硬件技术基础扎实；",
+      "major_requirement": "计算机、电子信息、微电子等相关专业应届毕业生",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校/应届",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "x86/ARM服务器硬件架构",
+        "BIOS/BMC固件的基本工作原理",
+        "Python",
+        "Linux Shell开发",
+        "PCIe协议",
+        "PXE/NFS等硬件调试环境",
+        "板卡与整机测试用例开发",
+        "示波器等测试工具的使用"
+      ],
+      "posted_at": "2026-12-18T03:25:16",
+      "first_seen_at": "2026-12-18T20:56:22.032278",
+      "last_seen_at": "2026-12-18T21:08:27.891164"
+    },
+    {
+      "id": 1216294,
+      "title": "【27届】终端软件测试工程师",
+      "company": "软通动力",
+      "brand": "软通动力",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3pCiVE3Pcctc3ETNxh3llmop.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://career.isoftstone.com/talent/htmls/xiaozhaozhiweixiangqing/index.html?id=P26121517442500001&recruitType=1",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "软件测试",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "【27届】终端软件测试工程师",
+      "major_requirement": "本科及以上学历，计算机相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校/应届",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "软件测试基础理论与常用测试方法",
+        "脚本或编程能力"
+      ],
+      "posted_at": "2026-12-18T03:24:39",
+      "first_seen_at": "2026-12-18T20:56:22.032278",
+      "last_seen_at": "2026-12-18T21:11:12.297867"
+    },
+    {
+      "id": 1216028,
+      "title": "低代码编程智能体的自动化质量校验能力研究",
+      "company": "京东",
+      "brand": "京东",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://campus.jd.com#/details?id=9485",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "人工智能",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "计算机科学、软件工程、人工智能等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "编程能力",
+        "数据结构与算法基础",
+        "Python",
+        "Java",
+        "JavaScript/TypeScript",
+        "Go",
+        "常用工程工具链",
+        "大语言模型",
+        "Agent",
+        "工具调用",
+        "RAG",
+        "Prompt Engineering",
+        "模型评测相关技术",
+        "单元测试",
+        "集成测试",
+        "静态分析",
+        "代码审查",
+        "CI/CD",
+        "覆盖率分析",
+        "安全扫描",
+        "CodingAgent",
+        "AI编程助手",
+        "自动化测试生成",
+        "代码大模型",
+        "评测基准建设",
+        "问题抽象与实验设计能力"
+      ],
+      "posted_at": "2026-12-17T22:58:25",
+      "first_seen_at": "2026-12-18T20:31:05.181959",
+      "last_seen_at": "2026-12-18T20:32:46.147583"
+    },
+    {
       "id": 1212520,
-      "title": "软件方案CSD （Customer Support Division）",
+      "title": "【27届】软件方案CSD （Customer Support Division）",
       "company": "软通动力",
       "brand": "软通动力",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3pCiVE3Pcctc3ETNxh3llmop.png",
@@ -27,7 +301,7 @@
       "recruit_type": "campus",
       "category": "技术",
       "subcategory": "测试",
-      "category_l3": "测试工程师",
+      "category_l3": "性能测试",
       "education_min": "master",
       "years_min": null,
       "years_max": null,
@@ -38,16 +312,17 @@
         "数学类",
         "人工智能",
         "自动化",
-        "计算机类",
-        "计算机科学与技术"
+        "计算机类"
       ],
-      "graduation_requirement": "全日制硕士及以上学历，计算机、自动化、数学、人工智能等相关专业应届毕业生",
-      "major_requirement": "全日制硕士及以上学历，计算机、自动化、数学、人工智能等相关专业应届毕业生",
+      "graduation_requirement": "【27届】软件方案CSD （Customer Support Division）\n全日制硕士及以上学历，计算机、自动化、数学、人工智能等相关专业应届毕业生",
+      "major_requirement": "计算机、自动化、数学、人工智能等相关专业应届毕业生",
       "major_status": "required",
       "overseas_students": null,
       "experience_level": "fresh",
       "experience_requirement": "在校/应届",
-      "graduation_years": [],
+      "graduation_years": [
+        2027
+      ],
       "accepts_fresh_grad": true,
       "deadline": null,
       "internship": null,
@@ -56,14 +331,14 @@
       "skills": [
         "Linux操作系统使用与常用命令",
         "系统配置能力",
-        "Python",
-        "C++",
+        "Python、C++等一门编程语言",
+        "看懂代码并做简单修改",
         "SpecCPU、FIO、Stream等常用性能测试工具的使用",
         "英文阅读能力"
       ],
       "posted_at": "2026-12-16T09:47:51",
       "first_seen_at": "2026-12-16T20:54:19.691064",
-      "last_seen_at": "2026-12-17T19:31:17.188970"
+      "last_seen_at": "2026-12-18T21:14:22.108862"
     },
     {
       "id": 1211390,
@@ -150,7 +425,7 @@
       ],
       "posted_at": "2026-12-16T06:25:25",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-17T19:19:22.992252"
+      "last_seen_at": "2026-12-18T19:19:33.233823"
     },
     {
       "id": 1211177,
@@ -240,7 +515,7 @@
       ],
       "posted_at": "2026-12-16T06:25:25",
       "first_seen_at": "2026-12-16T19:06:06.478424",
-      "last_seen_at": "2026-12-17T19:06:10.376552"
+      "last_seen_at": "2026-12-18T19:07:13.137907"
     },
     {
       "id": 1211391,
@@ -306,7 +581,7 @@
       ],
       "posted_at": "2026-12-16T06:23:26",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-17T19:19:22.992252"
+      "last_seen_at": "2026-12-18T19:19:33.233823"
     },
     {
       "id": 1211178,
@@ -375,7 +650,7 @@
       ],
       "posted_at": "2026-12-16T06:23:26",
       "first_seen_at": "2026-12-16T19:06:06.478424",
-      "last_seen_at": "2026-12-17T19:06:10.376552"
+      "last_seen_at": "2026-12-18T19:07:13.137907"
     },
     {
       "id": 1212839,
@@ -456,7 +731,7 @@
       ],
       "posted_at": "2026-12-16T05:09:00",
       "first_seen_at": "2026-12-16T21:22:37.958356",
-      "last_seen_at": "2026-12-17T21:16:32.648409"
+      "last_seen_at": "2026-12-18T21:26:35.335774"
     },
     {
       "id": 1212220,
@@ -537,7 +812,7 @@
       ],
       "posted_at": "2026-12-16T05:08:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1206537,
@@ -619,7 +894,7 @@
       ],
       "posted_at": "2026-12-13T23:33:33.411000",
       "first_seen_at": "2026-12-14T19:15:38.790196",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1205702,
@@ -677,7 +952,7 @@
       ],
       "posted_at": "2026-12-10T05:58:49",
       "first_seen_at": "2026-12-11T23:45:57.729870",
-      "last_seen_at": "2026-12-17T21:26:20.590202"
+      "last_seen_at": "2026-12-18T21:36:20.217458"
     },
     {
       "id": 1206287,
@@ -745,7 +1020,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-14T19:05:51.039200",
-      "last_seen_at": "2026-12-17T19:06:10.376552"
+      "last_seen_at": "2026-12-18T19:07:13.137907"
     },
     {
       "id": 1199317,
@@ -797,7 +1072,7 @@
       "skills": [],
       "posted_at": "2026-12-09T11:26:30",
       "first_seen_at": "2026-12-09T19:29:31.166301",
-      "last_seen_at": "2026-12-17T19:25:29.799803"
+      "last_seen_at": "2026-12-18T19:28:40.185873"
     },
     {
       "id": 1199015,
@@ -861,7 +1136,7 @@
       ],
       "posted_at": "2026-12-09T06:33:13",
       "first_seen_at": "2026-12-09T19:14:42.344183",
-      "last_seen_at": "2026-12-17T19:07:14.973226"
+      "last_seen_at": "2026-12-18T19:07:03.776258"
     },
     {
       "id": 1199289,
@@ -923,7 +1198,7 @@
       ],
       "posted_at": "2026-12-09T03:56:37",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-17T19:21:23.406983"
+      "last_seen_at": "2026-12-18T19:22:45.097021"
     },
     {
       "id": 1200673,
@@ -988,7 +1263,7 @@
       ],
       "posted_at": "2026-12-09T02:17:33",
       "first_seen_at": "2026-12-09T20:56:50.452255",
-      "last_seen_at": "2026-12-17T19:58:13.167047"
+      "last_seen_at": "2026-12-18T20:05:47.568895"
     },
     {
       "id": 1199759,
@@ -1047,7 +1322,7 @@
       ],
       "posted_at": "2026-12-08T19:12:56.474000",
       "first_seen_at": "2026-12-09T19:50:40.271704",
-      "last_seen_at": "2026-12-17T19:33:13.627864"
+      "last_seen_at": "2026-12-18T19:36:12.176233"
     },
     {
       "id": 1199748,
@@ -1106,7 +1381,7 @@
       ],
       "posted_at": "2026-12-08T19:12:56.474000",
       "first_seen_at": "2026-12-09T19:50:25.927195",
-      "last_seen_at": "2026-12-17T19:32:56.694126"
+      "last_seen_at": "2026-12-18T19:35:46.748945"
     },
     {
       "id": 1196304,
@@ -1175,7 +1450,7 @@
       ],
       "posted_at": "2026-12-07T10:49:50",
       "first_seen_at": "2026-12-07T21:28:19.313883",
-      "last_seen_at": "2026-12-17T19:45:10.162777"
+      "last_seen_at": "2026-12-18T19:47:28.057491"
     },
     {
       "id": 1194856,
@@ -1238,7 +1513,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:34:39.995922",
-      "last_seen_at": "2026-12-17T19:18:57.421444"
+      "last_seen_at": "2026-12-18T19:27:01.491894"
     },
     {
       "id": 1192202,
@@ -1293,7 +1568,7 @@
       ],
       "posted_at": "2026-12-03T23:45:37.055000",
       "first_seen_at": "2026-12-04T19:35:26.715836",
-      "last_seen_at": "2026-12-17T19:22:59.401181"
+      "last_seen_at": "2026-12-18T19:25:50.832829"
     },
     {
       "id": 1192160,
@@ -1349,7 +1624,7 @@
       ],
       "posted_at": "2026-12-03T23:45:37.055000",
       "first_seen_at": "2026-12-04T19:33:08.633062",
-      "last_seen_at": "2026-12-17T19:21:46.627187"
+      "last_seen_at": "2026-12-18T19:24:56.046371"
     },
     {
       "id": 1190078,
@@ -1407,7 +1682,7 @@
       ],
       "posted_at": "2026-12-03T10:05:03",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-17T21:26:20.590202"
+      "last_seen_at": "2026-12-18T21:36:20.217458"
     },
     {
       "id": 1190082,
@@ -1472,7 +1747,7 @@
       ],
       "posted_at": "2026-12-03T09:58:37",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-17T21:26:20.590202"
+      "last_seen_at": "2026-12-18T21:36:20.217458"
     },
     {
       "id": 1190084,
@@ -1534,7 +1809,7 @@
       ],
       "posted_at": "2026-12-03T09:55:26",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-17T21:26:20.590202"
+      "last_seen_at": "2026-12-18T21:36:20.217458"
     },
     {
       "id": 1190086,
@@ -1602,7 +1877,7 @@
       ],
       "posted_at": "2026-12-03T09:44:30",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-17T21:26:20.590202"
+      "last_seen_at": "2026-12-18T21:36:20.217458"
     },
     {
       "id": 1186209,
@@ -1670,7 +1945,7 @@
       ],
       "posted_at": "2026-12-01T18:15:39.251000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-17T19:24:28.609761"
+      "last_seen_at": "2026-12-18T19:27:09.954985"
     },
     {
       "id": 1185675,
@@ -1725,7 +2000,7 @@
       ],
       "posted_at": "2026-12-01T17:35:31.632000",
       "first_seen_at": "2026-12-03T16:29:29.959309",
-      "last_seen_at": "2026-12-17T19:18:58.724229"
+      "last_seen_at": "2026-12-18T19:21:04.443503"
     },
     {
       "id": 1183742,
@@ -1786,7 +2061,7 @@
       ],
       "posted_at": "2026-11-30T17:39:01",
       "first_seen_at": "2026-11-30T23:14:53.667692",
-      "last_seen_at": "2026-12-17T19:36:23.530300"
+      "last_seen_at": "2026-12-18T19:43:30.438511"
     },
     {
       "id": 1180422,
@@ -1868,7 +2143,7 @@
       ],
       "posted_at": "2026-11-30T15:55:31",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1182979,
@@ -1930,7 +2205,7 @@
       ],
       "posted_at": "2026-11-30T11:08:14",
       "first_seen_at": "2026-11-30T21:23:31.259346",
-      "last_seen_at": "2026-12-17T19:44:57.063585"
+      "last_seen_at": "2026-12-18T19:47:11.603480"
     },
     {
       "id": 1183787,
@@ -1983,7 +2258,7 @@
       ],
       "posted_at": "2026-11-30T09:05:51",
       "first_seen_at": "2026-11-30T23:18:27.442073",
-      "last_seen_at": "2026-12-17T20:17:36.184034"
+      "last_seen_at": "2026-12-18T20:25:58.085486"
     },
     {
       "id": 1179029,
@@ -2043,88 +2318,7 @@
       ],
       "posted_at": "2026-11-27T18:43:13",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-17T19:46:44.103290"
-    },
-    {
-      "id": 1180508,
-      "title": "汽车测试技术研发专家(J10072)",
-      "company": "广州虹科电子科技有限公司",
-      "brand": "广州虹科电子科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kOYxX4ihbL525fijTAZx0v.ico",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228944834423951351",
-      "status": "open",
-      "cities": [
-        "北京",
-        "上海",
-        "苏州",
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "测试开发",
-      "education_min": "phd",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "车辆工程",
-        "电子信息工程",
-        "通信工程",
-        "自动化"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "博士学历，汽车工程、车辆工程、电子信息工程、自动化、通信工程等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "汽车整车通信测试原理",
-        "三电系统测试方法",
-        "行业主流测试标准与设备（如 PCAN 系列、车载以太网交换机）",
-        "前沿技术洞察与落地能力",
-        "需求挖掘与方案设计",
-        "问题分析与难点攻克能力",
-        "英文读写能力"
-      ],
-      "posted_at": "2026-11-27T18:02:28",
-      "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T19:53:16.320408"
     },
     {
       "id": 1178823,
@@ -2194,7 +2388,7 @@
       ],
       "posted_at": "2026-11-27T17:11:34",
       "first_seen_at": "2026-11-27T21:37:09.485931",
-      "last_seen_at": "2026-12-17T20:20:57.313788"
+      "last_seen_at": "2026-12-18T20:24:46.572606"
     },
     {
       "id": 1176407,
@@ -2255,7 +2449,7 @@
       ],
       "posted_at": "2026-11-26T11:35:50",
       "first_seen_at": "2026-11-26T23:24:55.145369",
-      "last_seen_at": "2026-12-17T21:54:45.059161"
+      "last_seen_at": "2026-12-18T22:06:46.081509"
     },
     {
       "id": 1172879,
@@ -2316,7 +2510,7 @@
       ],
       "posted_at": "2026-11-25T14:11:59",
       "first_seen_at": "2026-11-25T21:30:19.220743",
-      "last_seen_at": "2026-12-17T19:59:26.418008"
+      "last_seen_at": "2026-12-18T20:00:57.752054"
     },
     {
       "id": 1168747,
@@ -2397,7 +2591,7 @@
       ],
       "posted_at": "2026-11-24T10:45:48.886000",
       "first_seen_at": "2026-11-24T20:42:55.433255",
-      "last_seen_at": "2026-12-17T19:33:03.878457"
+      "last_seen_at": "2026-12-18T19:35:56.310507"
     },
     {
       "id": 1169031,
@@ -2522,7 +2716,7 @@
       ],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T21:25:01.101768",
-      "last_seen_at": "2026-12-17T19:15:08.778784"
+      "last_seen_at": "2026-12-18T19:15:12.618890"
     },
     {
       "id": 1166217,
@@ -2603,7 +2797,7 @@
       ],
       "posted_at": "2026-11-23T16:07:10",
       "first_seen_at": "2026-11-23T22:29:40.838125",
-      "last_seen_at": "2026-12-17T20:54:33.563943"
+      "last_seen_at": "2026-12-18T21:04:37.076232"
     },
     {
       "id": 1166227,
@@ -2677,7 +2871,7 @@
       ],
       "posted_at": "2026-11-23T14:11:05",
       "first_seen_at": "2026-11-23T22:30:42.560186",
-      "last_seen_at": "2026-12-17T22:02:33.123451"
+      "last_seen_at": "2026-12-18T22:12:46.340864"
     },
     {
       "id": 1165641,
@@ -2742,7 +2936,7 @@
       ],
       "posted_at": "2026-11-23T10:51:57",
       "first_seen_at": "2026-11-23T21:33:46.721383",
-      "last_seen_at": "2026-12-17T19:21:23.406983"
+      "last_seen_at": "2026-12-18T19:22:45.097021"
     },
     {
       "id": 1163491,
@@ -2789,7 +2983,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-23T19:00:18.922099",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1162707,
@@ -2838,7 +3032,7 @@
       ],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1161998,
@@ -2910,7 +3104,7 @@
       ],
       "posted_at": "2026-11-21T11:19:57.385000",
       "first_seen_at": "2026-11-21T19:01:06.590068",
-      "last_seen_at": "2026-12-17T19:06:50.530509"
+      "last_seen_at": "2026-12-18T19:11:08.698813"
     },
     {
       "id": 1161174,
@@ -2971,7 +3165,7 @@
       ],
       "posted_at": "2026-11-20T13:39:04",
       "first_seen_at": "2026-11-20T21:56:42.128154",
-      "last_seen_at": "2026-12-17T20:57:27.057448"
+      "last_seen_at": "2026-12-18T21:03:48.593697"
     },
     {
       "id": 1161130,
@@ -3034,7 +3228,7 @@
       ],
       "posted_at": "2026-11-20T13:24:20",
       "first_seen_at": "2026-11-20T21:55:06.769927",
-      "last_seen_at": "2026-12-17T19:59:26.418008"
+      "last_seen_at": "2026-12-18T20:00:57.752054"
     },
     {
       "id": 1158719,
@@ -3107,116 +3301,7 @@
       ],
       "posted_at": "2026-11-20T00:00:00",
       "first_seen_at": "2026-11-20T19:00:19.150705",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
-    },
-    {
-      "id": 1158296,
-      "title": "整机测试工程师(J10544)",
-      "company": "吉翼具身智能",
-      "brand": "吉翼具身智能",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://jiyijushen.zhiye.com/campus/detail?jobAdId=fd741170-fcb6-45ed-b996-253a4341e4db",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "软件测试",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "机械电子工程",
-        "电子信息类",
-        "自动化",
-        "机器人工程",
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": "本科及以上，机器人工程、自动化、控制科学与工程、计算机、软件工程、电子信息、机械电子等相关专业，应届毕业生。",
-      "major_requirement": "本科及以上，机器人工程、自动化、控制科学与工程、计算机、软件工程、电子信息、机械电子等相关专业，应届毕业生。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Linux基础操作",
-        "Python",
-        "基础软件测试思维",
-        "缺陷管理流程",
-        "问题定位与日志分析能力"
-      ],
-      "posted_at": "2026-11-19T15:29:42",
-      "first_seen_at": "2026-11-19T23:24:26.240152",
-      "last_seen_at": "2026-12-17T21:33:20.329138"
-    },
-    {
-      "id": 1157422,
-      "title": "147教员岗",
-      "company": "中航通飞华南飞机工业有限公司",
-      "brand": "中航通飞华南飞机工业",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2rmeTF41rhVSYJZj01gN7r2.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=227774819247066500",
-      "status": "open",
-      "cities": [
-        "珠海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "珠海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "软件测试",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6666,
-      "salary_max": 18000,
-      "skills": [],
-      "posted_at": "2026-11-19T00:00:00",
-      "first_seen_at": "2026-11-19T21:49:45.410708",
-      "last_seen_at": "2026-12-17T19:01:20.251272"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     }
   ]
 }
